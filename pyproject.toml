@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-doctor"
+version = "0.1.0"
+description = "Audit your local Ollama models: context caps, tool-calling support, disk and VRAM — with fixes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["ollama", "llm", "local-llm", "diagnostics"]
+
+[project.scripts]
+ollama-doctor = "ollama_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
